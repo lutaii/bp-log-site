@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BP Log · Privacy</title>
+<style>
+  :root { --ink: #1E2024; --ink2: #6B6B73; --line: #EDEDF0; --fill: #F2F2F4; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: #fff; color: var(--ink);
+    font: 17px/1.55 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 56px 24px 80px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 40px; }
+  .app { display: flex; align-items: center; gap: 12px; font-weight: 600; font-size: 17px; }
+  .app svg { width: 28px; height: 28px; }
+  .lang { display: flex; background: var(--fill); border-radius: 999px; padding: 3px; }
+  .lang button {
+    font: inherit; font-size: 15px; font-weight: 500; color: var(--ink2);
+    border: 0; background: transparent; border-radius: 999px; padding: 6px 14px; cursor: pointer;
+  }
+  .lang button[aria-pressed="true"] { background: #fff; color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  h1 { font-size: 34px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; margin: 0 0 8px; }
+  .updated { color: var(--ink2); font-size: 15px; margin: 0 0 32px; }
+  .lead { font-size: 20px; line-height: 1.5; margin: 0 0 40px; }
+  h2 { font-size: 19px; font-weight: 600; margin: 36px 0 8px; }
+  p, ul { margin: 0 0 12px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 4px; }
+  .note { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--ink2); font-size: 15px; }
+  [lang="uk"] [data-l="en"], [lang="en"] [data-l="uk"] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="app">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/>
+        <path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/>
+      </svg>
+      BP Log
+    </div>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="en">English</button>
+      <button type="button" data-set="uk">Українська</button>
+    </div>
+  </header>
+
+  <article data-l="en">
+    <h1>Privacy</h1>
+    <p class="updated">Updated 12 December 2026</p>
+    <p class="lead">BP Log keeps your blood pressure readings on your phone. There is no account, no server, no analytics and no ads. We never receive any of your data.</p>
+
+    <h2>What the app keeps on your phone</h2>
+    <ul>
+      <li>Your readings: the two numbers, pulse, date and time, and anything you add, such as arm, position, medication or a note.</li>
+      <li>Your settings: name (optional), target, reminder times, doctor’s number (optional) and language.</li>
+    </ul>
+    <p>All of it is stored in the app’s own storage on the phone. Nothing is sent to us or anyone else.</p>
+
+    <h2>When data leaves the phone</h2>
+    <p>Only when you send it yourself: a CSV export or a PDF report for your doctor goes wherever you choose in the share sheet. BP Log doesn’t keep a copy anywhere else.</p>
+
+    <h2>Apple Health and Health Connect</h2>
+    <p>If you turn this on, BP Log writes your blood pressure and pulse to Apple Health (iPhone) or Health Connect (Android), and updates or removes them when you edit or delete a reading. Other apps and people you share Health data with can then see them. BP Log never reads anything from Health. You can turn it off in Settings at any time.</p>
+
+    <h2>Backups</h2>
+    <p>Your phone’s own backup (iCloud on iPhone, Google on Android) includes the app’s data, under your account. We have no access to it.</p>
+
+    <h2>Reminders and calls</h2>
+    <p>Reminders are scheduled on the phone itself; there is no push server. Calling your doctor or the emergency number opens your phone’s dialer. BP Log doesn’t record calls or numbers dialled.</p>
+
+    <h2>Deleting your data</h2>
+    <p>In Settings, “Delete all readings” removes your readings and “Erase everything” removes all data and starts the app from the beginning. Both also remove BP Log’s copies from Apple Health or Health Connect. Deleting the app removes everything it stored on the phone, but its copies in Health stay there until you delete them in that app.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about privacy: <a href="https://github.com/lutaii/bp-log-site/issues/new">open an issue on GitHub</a>.</p>
+
+    <p class="note">BP Log is a log for readings you take at home. It is not a medical device and does not diagnose, treat or prevent any condition.</p>
+  </article>
+
+  <article data-l="uk">
+    <h1>Приватність</h1>
+    <p class="updated">Оновлено 12 грудня 2026 року</p>
+    <p class="lead">BP Log зберігає ваші показники тиску на телефоні. Немає облікового запису, сервера, аналітики й реклами. Ми не отримуємо жодних ваших даних.</p>
+
+    <h2>Що додаток зберігає на телефоні</h2>
+    <ul>
+      <li>Ваші показники: обидва числа, пульс, дату й час, а також те, що ви додали: руку, положення, ліки чи нотатку.</li>
+      <li>Ваші налаштування: імʼя (необовʼязково), норму, час нагадувань, номер лікаря (необовʼязково) і мову.</li>
+    </ul>
+    <p>Усе це зберігається у сховищі самого додатка на телефоні. Нічого не надсилається ні нам, ні іншим.</p>
+
+    <h2>Коли дані залишають телефон</h2>
+    <p>Лише тоді, коли ви надсилаєте їх самі: файл CSV або звіт PDF для лікаря потрапляє туди, куди ви оберете в меню «Поділитися». BP Log ніде більше не зберігає копії.</p>
+
+    <h2>Apple Health і Health Connect</h2>
+    <p>Якщо ви це ввімкнете, BP Log записує ваш тиск і пульс в Apple Health (iPhone) або Health Connect (Android), а коли ви змінюєте чи видаляєте показник, оновлює чи видаляє його там. Їх бачитимуть інші додатки та люди, з якими ви ділитеся даними про здоровʼя. Звідти BP Log нічого не читає. Вимкнути це можна в налаштуваннях.</p>
+
+    <h2>Резервні копії</h2>
+    <p>Резервна копія телефона (iCloud на iPhone, Google на Android) містить і дані додатка у вашому обліковому записі. Ми не маємо до неї доступу.</p>
+
+    <h2>Нагадування і дзвінки</h2>
+    <p>Нагадування плануються на самому телефоні, без сервера. Дзвінок лікарю чи на номер екстреної допомоги відкриває звичайну телефонну програму. BP Log не записує дзвінки й набрані номери.</p>
+
+    <h2>Як видалити дані</h2>
+    <p>У налаштуваннях «Видалити всі показники» прибирає ваші показники, а «Стерти все» видаляє всі дані й запускає додаток спочатку. Обидві дії також прибирають копії BP Log з Apple Health чи Health Connect. Якщо видалити сам додаток, зникне все, що він зберігав на телефоні, а його копії в Health лишаться там, доки ви не видалите їх у тому додатку.</p>
+
+    <h2>Зміни</h2>
+    <p>Якщо ця політика зміниться, нова версія зʼявиться на цій сторінці з новою датою.</p>
+
+    <h2>Звʼязок</h2>
+    <p>Питання про приватність: <a href="https://github.com/lutaii/bp-log-site/issues/new">напишіть нам на GitHub</a>.</p>
+
+    <p class="note">BP Log це щоденник показників, які ви міряєте вдома. Він не є медичним виробом і не ставить діагноз, не лікує і не запобігає хворобам.</p>
+  </article>
+</main>
+<script>
+  const set = (l) => {
+    document.documentElement.lang = l;
+    document.title = l === 'uk' ? 'BP Log · Приватність' : 'BP Log · Privacy';
+    for (const b of document.querySelectorAll('[data-set]')) b.setAttribute('aria-pressed', b.dataset.set === l);
+  };
+  for (const b of document.querySelectorAll('[data-set]')) b.onclick = () => { set(b.dataset.set); history.replaceState(null, '', '#' + b.dataset.set); };
+  set(location.hash === '#uk' || location.hash === '#en' ? location.hash.slice(1)
+      : (navigator.language || '').toLowerCase().startsWith('uk') ? 'uk' : 'en');
+</script>
+</body>
+</html>
